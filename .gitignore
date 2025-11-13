@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+*.env
+!.env.example
+.DS_Store
+*.log
+
+# Test data and coverage
+test_data/
+htmlcov/
+.coverage
+.pytest_cache/
+
+# Pyrogram session files (IMPORTANT: Never commit these!)
+*.session
+*.session-journal
